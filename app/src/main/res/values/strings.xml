@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hörbrücke</string>
+
+    <string name="intro">Ihre Stimme wird aufgenommen, verstärkt und sofort auf den Kopfhörern wiedergegeben. Kopfhörer zuerst per Bluetooth verbinden.</string>
+    <string name="start">Start</string>
+    <string name="stop">Stopp</string>
+
+    <string name="idle">Bereit.</string>
+    <string name="starting">Verbinde mit den Kopfhörern …</string>
+    <string name="running">Läuft.</string>
+    <string name="running_detail">Läuft.\nMikrofon: %1$s\nAusgabe: %2$s</string>
+    <string name="stopped">Gestoppt.</string>
+
+    <string name="gain_label">Verstärkung: +%1$d dB</string>
+    <string name="mic_title">Mikrofon</string>
+    <string name="mic_headset">Kopfhörer-Mikrofon (AirPods)</string>
+    <string name="mic_phone">Handy-Mikrofon</string>
+    <string name="hint">Tipp: Klopfen Sie leicht auf einen AirPod. Schlägt der Balken oben stark aus, ist dieser AirPod gerade das Mikrofon. Bei Pfeifen die Verstärkung verringern.</string>
+
+    <string name="need_mic">Ohne Mikrofon-Freigabe geht es nicht. Bitte Start antippen und den Zugriff erlauben.</string>
+    <string name="err_start">Start nicht möglich: %1$s</string>
+    <string name="err_no_headset">Kein Bluetooth-Kopfhörer mit Mikrofon gefunden. Bitte AirPods verbinden und einsetzen, dann erneut starten.</string>
+    <string name="err_no_headphones">Bitte zuerst Kopfhörer verbinden. Über den Handy-Lautsprecher würde es pfeifen.</string>
+    <string name="err_mic">Das Mikrofon ließ sich nicht öffnen. Läuft gerade ein Anruf oder eine andere Aufnahme?</string>
+    <string name="err_out">Die Tonausgabe ließ sich nicht öffnen.</string>
+    <string name="err_speaker">Gestoppt: Der Ton wäre über den Handy-Lautsprecher gelaufen. Bitte Kopfhörer neu verbinden.</string>
+    <string name="err_generic">Fehler: %1$s</string>
+
+    <string name="dev_unknown">unbekannt</string>
+    <string name="dev_bluetooth">Bluetooth-Kopfhörer</string>
+    <string name="dev_phone_mic">Handy-Mikrofon</string>
+    <string name="dev_phone_speaker">Handy-Lautsprecher</string>
+    <string name="dev_phone_earpiece">Handy-Hörer</string>
+    <string name="dev_wired">Kabel-Kopfhörer</string>
+    <string name="dev_other">Gerätetyp %1$d</string>
+
+    <string name="notif_channel">Hörbrücke aktiv</string>
+    <string name="notif_title">Hörbrücke läuft</string>
+    <string name="notif_text">Mikrofon wird auf die Kopfhörer übertragen.</string>
+</resources>
